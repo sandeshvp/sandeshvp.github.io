@@ -1,231 +1,154 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="author" content="Sandesh Patnurkar">
-	<meta name="description=" content="Hello, I'm Sandesh Patnurkar. Find out more about me here.">
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
-	<link rel="icon" href="superman.jpeg">
-  	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
-	<link href="https://fonts.googleapis.com/css?family=Titillium+Web:400,400i,600,600i,700,700i" rel="stylesheet">
-	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
-	<link rel="stylesheet" href="style.css">
-	<script>
-		document.onreadystatechange = function () {
-		var state = document.readyState
-		if (state == 'interactive') {
-			document.getElementById('contents').style.visibility="hidden";
-		} else if (state == 'complete') {
-			setTimeout(function(){
-				document.getElementById('interactive');
-				document.getElementById('load').style.visibility="hidden";
-				document.getElementById('contents').style.visibility="visible";
-				},3950);
-			}
-		}
-	</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Sandesh Patnurkar">
+  <meta name="description" content="Sandesh Patnurkar is a Senior Software Engineer working on distributed systems, security infrastructure, Kubernetes, PKI, and workload identity.">
+  <meta name="theme-color" content="#f4f1eb">
+  <meta property="og:title" content="Sandesh Patnurkar | Security Infrastructure Engineer">
+  <meta property="og:description" content="Distributed systems, security infrastructure, Kubernetes, PKI, and workload identity.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sandeshvp.github.io/">
+  <link rel="icon" href="assets/images/superman.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Sandesh Patnurkar | Security Infrastructure Engineer</title>
 </head>
-
-<title>Sandesh Patnurkar | Full Stack Developer</title>
-
 <body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Sandesh Patnurkar home">SP<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#work">Selected work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-	<nav class="navbar navbar-inverse navbar-fixed-top">
-		<div class="container-fluid">
-			<div class="navbar-header">
-				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>                       
-				</button>
-				<a class="navbar-brand" href="#">Sandesh Patnurkar</a>
-			</div>
-			<div class="collapse navbar-collapse" id="myNavbar">
-				<ul class="nav navbar-nav">
-					<li><a href="#"><i class="fas fa-smile-wink" style="font-size:20px"></i></a></li>
-					<li><a href="#education"><i class="fas fa-graduation-cap" style="font-size:20px"></i></a></li>
-					<li><a href="#skills"><i class="fas fa-laptop-code" style="font-size:20px"></i></a></li>
-					<li><a href="#projects"><i class="fas fa-project-diagram" style="font-size:20px"></i></a></li>
-					<li><a href="#seminars"><i class="fas fa-file-alt" style="font-size:20px"></i></a></li
-				</ul>
-			</div>
-		</div>
-	</nav>
-	<hr>
+  <main id="top">
+    <section class="hero shell" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Senior Software Engineer · LinkedIn</p>
+        <h1 id="intro-title">I build identity and security infrastructure for distributed systems.</h1>
+        <p class="lede">I work at the intersection of Kubernetes, PKI, workload identity, and reliability—turning complex platform capabilities into systems that application teams can adopt and operate safely.</p>
+        <div class="actions">
+          <a class="button button-primary" href="assets/docs/sandesh_resume.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/p-sandesh" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://github.com/sandeshvp" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-aside">
+        <img src="assets/images/profile.jpg" alt="Portrait of Sandesh Patnurkar">
+        <p>Currently focused on workload identity and security infrastructure for large Kubernetes environments.</p>
+      </div>
+    </section>
 
-	<div id="load"></div>
-	<div id="contents">
-	<div class="container resume-font">
-		<div class="jumbotron">
-			<div class="row" id="bio">
-				<center> <img src="profile.jpg" class="img-circle img-responsive" alt="Profile Picture" style="width:40%; height:100%;"> </center>
-				<h1 class="text-primary text-center" style="color:grey">Sandesh Patnurkar</h1>
-				<p class="information">MS Computer Science</p>
-				<p class= "information"></p>
-				<hr>
-				<center>
-						<a href="https://www.linkedin.com/in/p-sandesh" target="_blank" class="container icon icon-cube lnk"></a>
-						<a href="https://github.com/sandeshvp" target="_blank" class="container icon icon-cube gh"></a>
-						<a href="mailto:sandeshv@buffalo.edu" class="container icon icon-cube gm"></a>
-				</center>
-			</div>
+    <section id="work" class="section shell" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 · Selected work</p>
+        <h2 id="work-title">Infrastructure that makes secure systems easier to run.</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card work-card-featured">
+          <p class="card-number">01</p>
+          <h3>Kubernetes-native certificate issuance</h3>
+          <p>Designed components of a cert-manager-based workload identity platform, including a custom issuer controller that reconciles and approves requests, issues workload certificates, and scales horizontally.</p>
+          <p class="muted">Kubernetes · cert-manager · Go · PKI · Custom controllers</p>
+        </article>
+        <article class="work-card">
+          <p class="card-number">02</p>
+          <h3>SPIFFE adoption at platform scale</h3>
+          <p>Drove adoption of workload identity across server frameworks and production workflows, resolving integration blockers with infrastructure, security, and application teams. Implemented host certificates with SPIFFE URIs in SPIRE.</p>
+          <p class="muted">SPIFFE · SPIRE · Workload identity · Platform engineering</p>
+        </article>
+        <article class="work-card">
+          <p class="card-number">03</p>
+          <h3>Streaming security analytics</h3>
+          <p>Built streaming ingestion pipelines for endpoint telemetry, Kubernetes logs, and security data at eBay, turning detection use cases into actionable signals for incident responders.</p>
+          <p class="muted">Apache Flink · Kafka · Hadoop · Security analytics</p>
+        </article>
+      </div>
+    </section>
 
-			<div class="row" id="education">
-				<hr>					
-				<h3 class="text-primary"><i class="fas fa-graduation-cap" style="font-size:40px"></i> Education</h3>
-				<hr>
-				<ul style="list-style-type:none">
-					<li><strong><i class="fas fa-user-graduate"></i> Master of Science, Computer Science and Engineering.</strong></li> 
-					<strong>State University of New York at Buffalo, NY, USA</strong>
-						<p class="indent-this"><strong>December 2018, GPA: 3.467/4</strong></p>
-						<p>Courses: Analysis of Algorithms, Database Systems, Data Mining and Bioinformatics, Data Intensive Computing, Computer Security, Computer Vision and Image Processing, Computer Architecture.</p>
-					<li><strong><i class="fas fa-user-graduate"></i> Bachelor of Engineering, Information Technology.</strong></li>
-					<strong>Government College of Engineering, Aurangabad, MH, INDIA</strong>
-						<p class="indent-this"><strong>May 2017, GPA: 6.875/10</strong></p>
-						<p>Courses: Analysis of Algorithms, Object-Oriented Programming, Database Management Systems, Programming in Java, Data Structures, Theory of Computation, Microprocessor and Interfacing, Operating Systems, Information Retrieval, Computer Networks.</p>
-				</ul>
-				<hr>
-			</div>
-			
-			<div class="row" id="skills">
-				<h3 class="text-primary"><i class="fas fa-laptop-code" style="font-size:40px"></i> Skills</h3>
-				<hr>
-				<ul style="list-style-type:none">
-					<li><h3><strong>Programming:</strong></h3><h1> <i class="fab fa-java" style="color:orange"></i> <i class="fab fa-html5" style="color:rgb(150, 65, 65)"></i> <i class="fab fa-css3-alt" style="color:yellow"></i> <i class="fab fa-js-square" style="color:yellow"></i> <i class="fab fa-python" style="color:rgb(59, 59, 128)"></i> </h1></li>
-					<li><h3><strong>Frameworks:</strong></h3> <h1><i class="fab fa-wordpress" style="color:rgb(57, 57, 133)"></i> <i class="fab fa-angular" style="color:rgb(122, 53, 53)"></i></h1></li>
-					<li><h3><strong>Operating Systems:</strong></h3> <h1><i class="fab fa-linux"></i> <i class="fab fa-ubuntu" style="color:orange"></i> <i class="fab fa-windows" style="color:rgb(89, 89, 231)"></i> <i class="fab fa-apple" style="color:white"></i></h1></li>
-					<li><h3><strong>Tools and Services:</strong></h3><h1> <i class="fab fa-jira" style="color:blue"></i> <i class="fab fa-github"></i></h1></li>
-				</ul>
-				<hr>
-			</div>
-			
-			<div class="row" id="projects">
-				<h3 class="text-primary"><i class="fas fa-project-diagram" style="font-size:40px"></i> Projects</h3>
-				<hr>
-				<ul>
-					<li><i><strong>Relational Query Engine</strong></i>
-					<p class="indent-this"><strong>Feb - May 2018</strong></p></li>
-					<ul>
-						<li>Built a Relational Query Engine that evaluated SQL queries and gave their correct output.</li>
-						<li>Technologies used: Java.</li>
-					</ul>
-					<li><i><strong>Implementation of PCA and Apriori Algorithms</strong></i>
-					<p class="indent-this"><strong>Sept - Dec 2018</strong></p></li>
-					<ul>
-						<li>Implemented the PCA algorithm to reduce higher dimensional data to 2 dimensions from scratch.</li>
-						<li>Implemented the Apriori algorithm and the rule generation algorithm to find frequent itemsets in a gene dataset from scratch.</li>
-						<li>Technologies used: Python, NumPy Library.</li>
-					</ul>
-					<li><i><strong>Classification Algorithms</strong></i>
-					<p class="indent-this"><strong>Sept - Dec 2018</strong></p></li>
-					<ul>
-						<li>Classified data (both discrete and continuous) using nearest neighbour and decision tree algorithms that were implemented in Python from scratch with the help of NumPy and Pandas libraries.</li>
-						<li>Performed 10-fold cross validation to evaluate performance metrics such as accuracy, precision, recall and f-1 measure of both algorithms.</li>
-						<li>Technologies used: Python, NumPy and Pandas libraries.</li>
-					</ul>
-					<li><i><strong>Data Aggregation, Big Data Analysis and Visualization</strong></i>
-					<p class="indent-this"><strong>Feb-May 2018</strong></p></li>
-					<ul>
-						<li>Collected tweets and news articles on a topic of interest using R, processed the data using Python and Hadoop's MapReduce framework and visualized the data in a word-cloud using D3.js.</li>
-						<li>Technologies used: R, Python, Hadoop, HTML5, CSS3, D3.js.</li>
-					</ul>
-					<li><i><strong>Data Collection and Exploratory Data Analysis</strong></i>
-					<p class="indent-this"><strong>Feb - May 2018</strong></p></li>
-					<ul>
-						<li>Collected tweets on a topic of interest, extracted their geolocations and plotted a heat map to find out the locations from where most tweets were tweeted.</li>
-						<li>Technologies used: R.</li>
-					</ul>
-					<li><i><strong>To-Do App - MEAN Stack</strong></i>
-					<p class="indent-this"><strong>May - June 2018</strong></p></li>
-					<ul>
-						<li>Built a To-Do app using NodeJS as backend and AngularJS as frontend which was connected using ExpressJS. Used MongoDB as the database.</li>
-						<li>Improved the front end design using Google Material Design Lite. Designed it as a Student- Teacher application wherein students could only read the To-Dos and Teachers could add, delete and update the to dos.</li>
-						<li>Technologies used: MongoDB, ExpressJS, AngularJS, NodeJS.</li>
-					</ul>
-					<li><i><strong>Spatial Pyramid Matching for Scene Classification</strong></i>
-					<p class="indent-this"><strong>Sep - Dec 2017</strong></p></li>
-					<ul>
-						<li>Built a scene classification system using Spatial Pyramid Matching based on bag-of-words approach.</li>
-						<li>Technologies used: MATLAB.</li>
-					</ul>
-					<li><i><strong>OS Process Scheduling Algorithms Simulator</strong></i>
-					<p class="indent-this"><strong>Aug 2016- May 2017</strong></p></li>
-					<ul>
-						<li>Built a simulator for various Operating Systems process scheduling algorithms. Implemented using J2EE technologies like JSP and Servlet and Database connectivity using MySQL.</li>
-						<li>Technologies used: Java, MYSQL.</li>
-					</ul>
-					<li><i><strong>Guessing game on FPGA board</strong></i>
-					<p class="indent-this"><strong>Feb - May 2018</strong></p></li>
-					<ul>
-						<li>Designed a guessing game using VHDL on Basys 3 FPGA board. 2 player game where first a user would enter a hex number through 16 slider switches and save it and player 2 would try and guess the correct number. Shows the number of attempts taken to guess in decimal after guessing the number correctly.</li>
-						<li>Technologies used: VHDL, Vivado.</li>
-					</ul>
-					<li><i><strong>Scale-Space Blob Detection</strong></i>
-					<p class="indent-this"><strong>Sep - Dec 2017</strong></p></li>
-					<ul>
-						<li>Implemented a Laplacian blob detector</li>
-						<li>Technologies used: MATLAB.</li>
-					</ul>
-					<li><i><strong>Homography and Fundamental Matrix Estimation</strong></i>
-					<p class="indent-this"><strong>Sep-Dec 2017</strong></p></li>
-					<ul>
-						<li>Implemented a robust homography and fundamental matrix estimation to register pairs of images seperated by a 2D or 3D projective transformation and stitched them together.</li>
-						<li>Technologies used: MATLAB.</li>
-					</ul>
-					<li><i><strong>Travel Web Application</strong></i>
-					<p class="indent-this"><strong>Jan - May 2016</strong></p></li>
-					<ul>
-						<li>A web application that gave best suitable travel means and routes based on budget constraint. Implemented in Java with database connectivity using MySQL and Web Page designing using HTML and CSS.</li>
-						<li>Technologies used: Java, JSP, HTML, CSS, MySQL.</li>
-					</ul>
-				</ul>
-				<hr>
-			</div>
-			<div class="row" id="seminars">
-				<h3 class="text-primary"><i class="fas fa-file-alt" style="font-size:40px"></i>Seminars</h3>
-				<hr>
-				<ul>
-					<li><i><strong>Designing interfaces for people with disabilities</strong></i>
-					<p class="indent-this"><strong> Feb - May 2015</strong></p></li>
-					<ul>
-						<li>Discussed the different possible methods of designing interfaces for people with various kinds of disabilities.</li>
-					</ul>
-					<li><i><strong>Weather monitoring using Artificial Intelligence</strong></i>
-					<p class="indent-this"><strong>Feb - May 2016</strong></p></li>
-					<ul>
-						<li>Discussed how Machine Learning can be used to predict the weather.</li>
-					</ul>
-				</ul>
-				<hr>
-				<h3 class="text-primary"><i class="fas fa-file-alt" style="font-size:40px"></i> Certifications</h3>
-				<hr>
-				<ul>
-					<li>Successfully cleared N-5 level in Japanese Language Proficiency Test.</li>
-					<li>Completed Deutsch (A1) German Course Exam of Goethe Institute format.</li>
-				</ul>
-				<hr>
-				<h3 class="text-primary"><i class="fas fa-theater-masks" style="font-size:40px"></i>Extra-curricular activities</h3>
-				<hr>
-				<ul>
-					<li>Taught English, Maths and Science to students from 5th grade to 10th grade at a private institute.</li>
-					<li>Served as <i>Student-Alumni Team</i> member at Government College of Engineering, Aurangabad</li>
-				<ul>
-					<li>Managed and organized various events conducted by SAT including a Global Alumni Meet that was attended by over 2000 Alumni of our institute.</li>
-				</ul>
-					<li>Won multiple awards in various Dance competitions.</li>
-					<li>Participated in Blind Coding Contest held at Wings event where we had to write a code for the given problem statement without looking at the window screen.</li>
-					<li>Participated in Code Ladder, a variation of Snake and Ladder where every correct answer to a Coding problem took you ahead and wrong one pulled you down.</li>
-				</ul>
-				<hr>
-			</div>
-			<a href="sandesh_resume.pdf" target="_blank">Click here</a> to view my resume.
-		</div>
-	</div>
-</div>
+    <section id="experience" class="section section-lined shell" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">02 · Experience</p>
+        <h2 id="experience-title">A career in systems, security, and platform engineering.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-meta"><span>Sep 2025 — Present</span><span>LinkedIn</span></div>
+          <div>
+            <h3>Senior Software Engineer</h3>
+            <p>Build and operate workload identity systems for Kubernetes as part of the PKI and Security Infrastructure team. Developed certificate delivery and issuance components, added legacy CA compatibility, and strengthened observability with logs, metrics, alerts, and scheduled end-to-end tests.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-meta"><span>Jan 2022 — Sep 2025</span><span>LinkedIn</span></div>
+          <div>
+            <h3>Software Engineer</h3>
+            <p>Worked on distributed infrastructure and security systems, contributing to platform design, implementation, operational readiness, and production support.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-meta"><span>Jun 2019 — Jan 2022</span><span>eBay</span></div>
+          <div>
+            <h3>Software Engineer · Security Analytics and Data Engineering</h3>
+            <p>Built data pipelines and analytical workflows used by eBay’s incident response organization. Partnered with detection and response teams to onboard data sources and deliver investigation-ready security signals.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
+    <section id="about" class="section about-grid shell" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 · About</p>
+        <h2 id="about-title">Technical depth with a platform mindset.</h2>
+      </div>
+      <div class="about-copy">
+        <p>I enjoy working on problems where distributed systems, security, and operations meet. My focus is building dependable infrastructure with clear interfaces—systems that are secure by default without becoming a barrier to the teams using them.</p>
+        <div class="tag-list" aria-label="Areas of expertise">
+          <span>Distributed systems</span><span>Security infrastructure</span><span>Kubernetes</span><span>PKI</span><span>SPIFFE / SPIRE</span><span>Reliability</span><span>Technical leadership</span>
+        </div>
+        <div class="education">
+          <h3>Education</h3>
+          <p><strong>MS, Computer Science and Engineering</strong><br>State University of New York at Buffalo</p>
+          <p><strong>BE, Information Technology</strong><br>Government College of Engineering, Aurangabad</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact shell" aria-labelledby="contact-title">
+      <p class="eyebrow">04 · Contact</p>
+      <h2 id="contact-title">Interested in building reliable systems?</h2>
+      <p>I’m always interested in thoughtful conversations about infrastructure, security, and developer platforms.</p>
+      <div class="actions">
+        <a class="button button-primary" href="https://www.linkedin.com/in/p-sandesh" target="_blank" rel="noopener">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/sandeshvp" target="_blank" rel="noopener">View GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <span>© 2026 Sandesh Patnurkar</span>
+    <span>Built with HTML and CSS</span>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('#site-nav');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('is-open', !open);
+    });
+    nav.addEventListener('click', (event) => {
+      if (event.target.matches('a')) {
+        toggle.setAttribute('aria-expanded', 'false');
+        nav.classList.remove('is-open');
+      }
+    });
+  </script>
 </body>
-
 </html>
